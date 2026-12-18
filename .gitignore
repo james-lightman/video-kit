@@ -1,0 +1,6 @@
+node_modules/
+out/
+video/index.html
+video/lib/
+video/.hyperframes/
+video/renders/
